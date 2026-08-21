@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant Gallery - Invitation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Gallery</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Our Gallery</h1>
+            <p class="hero-subtitle">Discover beautiful moments captured in time</p>
+            <a href="#gallery" class="cta-button">Explore Gallery</a>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Featured Collection</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="photography">Photography</button>
+                <button class="filter-btn" data-filter="art">Art</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid">
+                <!-- Item 1 -->
+                <div class="gallery-item" data-category="photography">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&h=500&fit=crop" alt="Mountain landscape">
+                        <div class="overlay">
+                            <p class="overlay-text">Mountain View</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item" data-category="art">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578926078328-123b82e1e9d0?w=500&h=500&fit=crop" alt="Abstract art">
+                        <div class="overlay">
+                            <p class="overlay-text">Abstract Dreams</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178f50002cbc?w=500&h=500&fit=crop" alt="Event celebration">
+                        <div class="overlay">
+                            <p class="overlay-text">Celebration</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item" data-category="photography">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop" alt="Portrait">
+                        <div class="overlay">
+                            <p class="overlay-text">Portrait</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item" data-category="art">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560807707-38cc396ce38f?w=500&h=500&fit=crop" alt="Artistic creation">
+                        <div class="overlay">
+                            <p class="overlay-text">Creativity</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519671482677-e6a51edf5d75?w=500&h=500&fit=crop" alt="Wedding event">
+                        <div class="overlay">
+                            <p class="overlay-text">Special Moments</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="gallery-item" data-category="photography">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1495962307149-1e1024e7f4bc?w=500&h=500&fit=crop" alt="Nature photography">
+                        <div class="overlay">
+                            <p class="overlay-text">Nature's Beauty</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="gallery-item" data-category="art">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=500&h=500&fit=crop" alt="Digital art">
+                        <div class="overlay">
+                            <p class="overlay-text">Digital Art</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 9 -->
+                <div class="gallery-item" data-category="events">
+                    <div class="gallery-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=500&h=500&fit=crop" alt="Concert event">
+                        <div class="overlay">
+                            <p class="overlay-text">Live Event</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close">&times;</button>
+        <img class="lightbox-image" src="" alt="">
+        <button class="lightbox-prev">&#10094;</button>
+        <button class="lightbox-next">&#10095;</button>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About This Gallery</h2>
+            <p class="about-text">Welcome to our elegant gallery showcasing curated collections of photography, art, and special events. Each image tells a unique story, capturing moments of beauty, creativity, and inspiration. We celebrate the artistry and vision of talented creators from around the world.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Elegant Gallery. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
